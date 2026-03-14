@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>Interactive Data Dashboard</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#user">User</a></li>
+                <li><a href="#weather">Weather</a></li>
+                <li><a href="#todo">To do</a></li>
+                <li><a href="#product">Product Search</a></li>
+            </ul>
+            <button id="toggleBtn">Toggle</button>
+        </nav>
+    </header>
+    <div class="hero" id="home">
+        <h2>A dynamic dashboard to explore API data and DOM interactions in real time.</h2>
+    </div>
+    <section id="user">
+        <h2>Random User Generator</h2>
+        <button id="generateUser">Generate User</button>
+        <div id="userCard">
+        </div>
+    </section>
+    <section id="weather">
+        <h2>Weather search</h2>
+        <input type="text" id="cityInput" placeholder="Enter the city name">
+        <button id="searchWeather">Search</button>
+
+        <div id="weatherResult"></div>
+    </section>
+    <section id="todo">
+        <h2> To do List</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter the task">
+        <button id="addTask">Add</button>
+
+        <ul id ="tasklist"></ul>
+
+    </section>
+    <section id="product">
+        <h2>Product Search</h2>
+
+        <input type="text" id="searchBox" placeholder="Search product">
+
+        <ul id="productList">
+            <li>Laptop</li>
+            <li>Phone</li>
+            <li>Headphones</li>
+            <li>Keyboard</li>
+            <li>Mouse</li>
+            <li>Camera</li>
+            <li>SmartWatch</li>
+            <li>Tablet</li>
+            <li>Speaker</li>
+            <li>Monitor</li>
+        </ul>
+    </section>
+
+
+    <script src="script.js"></script>
+
+    
+</body>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-left">
+            <h3>Interactive Data Dashboard</h3>
+            <p>Efficient tools in one place.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#user">User</a></li>
+                <li><a href="#weather">Weather</a></li>
+                <li><a href="#todo">To do</a></li>
+                <li><a href="#product">Product Search</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>Email: support@interactivedashboard.com</p>
+
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+              <p>© 2026 Interactive Data Dashboard</p>
+            </div>
+        </div>
+    </div>
+</html>
